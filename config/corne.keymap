@@ -87,7 +87,7 @@
             bindings = <
             &kp ESC 	        &kp TAB             &kp COLON          &kp GRAVE      &kp CLCK    			            &kp HOME    &kp PG_DN   &kp PG_UP    &kp END    &kp DEL 
             &hm LSHIFT BSLH    &kp LEFT             &kp DOWN        &kp UP          &kp RIGHT                        &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT           &hm RSHIFT SEMICOLON
-            &hm LCTRL  LG(Z)      &hm LWIN LG(X)   &hm LCTRL LG(C)       &hm LALT  TAB     &kp LG(V)                        &bt BT_CLR  &kp RALT       &kp RCTRL       &kp RWIN               &hm RCTRL ENTER
+            &hm LCTRL  LG(Z)      &hm LWIN LG(X)   &hm LCTRL LG(C)       &hm LALT  TAB     &kp LG(V)                        &bt BT_CLR  &studio_unlock       &kp RCTRL       &kp RWIN               &hm RCTRL ENTER
                                                                            &kp TAB  &to NUMBER_L  &kp SPACE      &kp BSPC  &to NAV_L  &kp ENTER
             >;
 		};
